@@ -1,0 +1,37 @@
+:root {
+}
+
+.contenedor {
+    flex-direction: column;
+    align-items: center;
+    background-image: url("project://database/Assets/Pixel%20Skies%20DEMO/Pixel%20Skies%201920x1080px%20(Full%20HD)/demo01_PixelSky_1920x1080.png?fileID=2800000&guid=e7f9251d007ab1547bd1c48a700894c3&type=3#demo01_PixelSky_1920x1080");
+}
+
+.boton {
+    font-size: 30px;
+    -unity-font-style: bold;
+    margin-top: 40px;
+    background-image: url("project://database/Assets/Buttons/PNG/27Button_Long_Red.png?fileID=2800000&guid=184fc020424fe944584c02013872e731&type=3#27Button_Long_Red");
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    background-color: rgba(0, 0, 0, 0);
+    width: 400px;
+    height: 100px;
+    color: rgb(255, 255, 255);
+    -unity-font-definition: url("project://database/Assets/UI%20Toolkit/UnityThemes/UnityDefaultRuntimeTheme.tss?fileID=2230732570650464555&guid=897104eed10f02542bd14ff0c9833d7d&type=3#NotInter-Regular");
+}
+
+.resultado {
+    width: 600px;
+    height: 400px;
+    flex-direction: column;
+    font-size: 24px;
+    white-space: normal;
+    -unity-font-style: bold;
+    color: rgb(255, 255, 255);
+    background-color: rgb(211, 174, 97);
+}
+
+.opciones {
+    font-size: 20px;
+    -unity-font-style: bold;
+}

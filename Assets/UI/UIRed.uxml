@@ -1,0 +1,8 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/UIRed.uss?fileID=7433441132597879392&amp;guid=a009346fb1cac314d9b86dd871b706a1&amp;type=3#UIRed"/>
+    <ui:VisualElement name="Contenedor" class="contenedor" style="flex-grow: 1;">
+        <ui:Button text="Descargar datos" name="BotonLeer" class="boton"/>
+        <ui:TextField label="Datos Descargados:&#10;" placeholder-text="" name="Resultado" multiline="true" password="false" vertical-scroller-visibility="AlwaysVisible" class="resultado"/>
+        <ui:DropdownField label="Opciones" name="Opciones" choices="Pisces,Sagittarius,Taurus" class="opciones" style="color: rgb(0, 0, 0); -unity-font-style: bold;"/>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,11 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Login.uss?fileID=7433441132597879392&amp;guid=0db0d09db403b2b4bb39fd69418a077f&amp;type=3#Login"/>
+    <ui:VisualElement name="Contenedor" class="contenedor" style="flex-grow: 1; border-top-width: 100px; border-bottom-width: 100px; background-image: url(&quot;project://database/Assets/Pixel%20Skies%20DEMO/Pixel%20Skies%201920x1080px%20(Full%20HD)/demo02_PixelSky_1920x1080.png?fileID=2800000&amp;guid=23e37d0059af18c4f81beec3bf9f8d1a&amp;type=3#demo02_PixelSky_1920x1080&quot;); background-color: rgba(124, 27, 66, 0.03);">
+        <ui:VisualElement name="Panel" class="panel" style="flex-grow: 1; height: 80px; justify-content: center; border-top-left-radius: 200px; border-bottom-left-radius: 200px; border-bottom-right-radius: 200px; border-top-right-radius: 200px; background-color: rgba(189, 189, 218, 0.48);">
+            <ui:Label text="LOG IN" name="titulo" class="titulo" style="-unity-font-style: bold; color: rgb(255, 255, 255);"/>
+            <ui:TextField label="Log in to continue" placeholder-text="@username" name="Usuario" class="usuario"/>
+            <ui:TextField label="" placeholder-text="password" name="Contrasena" class="usuario"/>
+            <ui:Button text="SIGN IN" class="boton" style="top: 100px;"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
